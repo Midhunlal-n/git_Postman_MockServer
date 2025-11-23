@@ -1,0 +1,223 @@
+{
+	"info": {
+		"_postman_id": "ca3298e1-818e-4187-8c46-af2b90948a7b",
+		"name": "Demo Mock Server",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48285131",
+		"_collection_link": "https://midhunlaln-4055551.postman.co/workspace/midhunlal's-Workspace~888bcea0-8733-4df2-830c-8fc6c35515a5/collection/48285131-ca3298e1-818e-4187-8c46-af2b90948a7b?action=share&source=collection_link&creator=48285131"
+	},
+	"item": [
+		{
+			"name": "Get Req - Mock Server",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "{{url}}/getDemo",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"getDemo"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Get Req - Example",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "{{url}}/getDemo",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"getDemo"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\r\n    \"message\":\"Hello from Postman - This is a mocked Response\"\r\n}"
+				}
+			]
+		},
+		{
+			"name": "Post Req - Mock Server",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"role\":\"{{Role}}\"\r\n}"
+				},
+				"url": {
+					"raw": "{{url}}/PostDemo",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"PostDemo"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Post Req - Example ADMIN",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"role\":\"Admin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/PostDemo",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"PostDemo"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						}
+					],
+					"cookie": [],
+					"body": "{\r\n    \"message\":\"POST Resp - Welcome Admin\"\r\n}"
+				},
+				{
+					"name": "Post Req - Example USER",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"role\":\"User\"\r\n}"
+						},
+						"url": {
+							"raw": "{{url}}/PostDemo",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"PostDemo"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						}
+					],
+					"cookie": [],
+					"body": "{\r\n    \"message\":\"Welcome User --\"\r\n}"
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": "https://9b37a2ea-b655-4948-aa71-057622ded016.mock.pstmn.io"
+		},
+		{
+			"key": "Role",
+			"value": ""
+		}
+	]
+}
